@@ -7,6 +7,7 @@ import {
   getDocs, serverTimestamp
 } from "firebase/firestore";
 import { useAuth } from "../context/AuthContext";
+import Brand from "../components/Brand";
 
 export default function ResourceDetail() {
   const { id } = useParams();
@@ -167,12 +168,7 @@ export default function ResourceDetail() {
       {/* Navbar */}
       <nav className="bg-gray-900 border-b border-gray-800 px-6 py-4 flex items-center justify-between">
         <div className="flex items-center gap-6">
-          <div className="flex items-center gap-3">
-            <div className="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold">P</span>
-            </div>
-            <span className="text-white font-bold text-lg">PureNode</span>
-          </div>
+          <Brand />
           <button onClick={() => navigate("/dashboard")} className="text-gray-400 hover:text-white text-sm">Dashboard</button>
           <button onClick={() => navigate("/vault")} className="text-gray-400 hover:text-white text-sm">Vault</button>
         </div>

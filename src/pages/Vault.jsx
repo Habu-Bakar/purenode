@@ -5,6 +5,7 @@ import { useAuth } from "../context/AuthContext";
 import { useNavigate } from "react-router-dom";
 import ResourceCard from "../components/ResourceCard";
 import UploadModal from "../components/UploadModal";
+import Brand from "../components/Brand";
 
 const COURSE_CODES = [
   "All", "SEN401", "SEN301", "SEN201", "SEN101",
@@ -93,12 +94,7 @@ export default function Vault() {
       {/* Navbar */}
       <nav className="bg-gray-900 border-b border-gray-800 px-6 py-4 flex items-center justify-between">
         <div className="flex items-center gap-6">
-          <div className="flex items-center gap-3">
-            <div className="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold">P</span>
-            </div>
-            <span className="text-white font-bold text-lg">PureNode</span>
-          </div>
+          <Brand />
           <button
             onClick={() => navigate("/dashboard")}
             className="text-gray-400 hover:text-white text-sm transition-all"

@@ -1,3 +1,21 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+body {
+  background-color: #e8ecf4;
+}
+
+/* Light theme: default "white" text becomes dark; solid coloured buttons keep white text */
+.text-white {
+  color: #1b1f3b;
+}
+.text-white[class*="bg-indigo-"],
+.text-white[class*="bg-green-"],
+.text-white[class*="bg-red-"],
+[class*="bg-indigo-6"] .text-white {
+  color: #ffffff;
+}
+.text-white:disabled {
+  color: #6b7390;
+}
